@@ -1,0 +1,112 @@
+{
+    "PEACEKEEPER": {
+  "items": [
+    {
+      "_id": "6b1dc3d19dc1fc85a85fb40f",
+      "_tpl": "6b1b2a614c9cf1a468f93ec7",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "single"
+        },
+        "BuyRestrictionMax": 1,
+        "Foldable": {
+          "Folded": false
+        }
+      }
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d0",
+      "_tpl": "6b1b3ad84c9cf1a468f93ecd",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_stock"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d1",
+      "_tpl": "5de8eac42a78646d96665d91",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d2",
+      "_tpl": "55802f5d4bdc2dac148b458f",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_pistol_grip"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d3",
+      "_tpl": "55d44fd14bdc2d962f8b456e",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_charge"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d4",
+      "_tpl": "6b1d606e108ee4fce7493b3d",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_barrel"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d5",
+      "_tpl": "6b1b3abb4c9cf1a468f93ecb",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_handguard"
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d6",
+      "_tpl": "5bc09a18d4351e003562b68e",
+      "parentId": "6b1dc3d19dc1fc85a85fb40f",
+      "slotId": "mod_sight_rear",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6b1dc3cf9dc1fc85a85fb3d7",
+      "_tpl": "5bc09a30d4351e00367fb7c8",
+      "parentId": "6b1dc3cf9dc1fc85a85fb3d5",
+      "slotId": "mod_sight_front",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    }
+  ],
+  "barter_scheme": {
+    "6b1dc3d19dc1fc85a85fb40f": [
+      [
+        {
+          "count": 350,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b1dc3d19dc1fc85a85fb40f": 3
+  }
+    }
+}
