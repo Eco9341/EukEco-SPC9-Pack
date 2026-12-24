@@ -1,0 +1,565 @@
+{
+  "6b2c58e3e1b06cfd25cd9fd1": {
+    "itemTplToClone": "5de7bd7bfd6b4e6e2276dc25",
+    "parentId": "5447b5e04bdc2d62278b4567",
+    "handbookParentId": "5b5f796a86f774093f2ed3c0",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/SPC9/weapon_spc45_container.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_name": "mod_stock",
+          "_id": "59985e2686f77427a674c43e",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b1b3ad84c9cf1a468f93ecd"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+            "_id": "5fb64bc92b1b027b1f50bcf4",
+            "_mergeSlotWithChildren": false,
+            "_name": "mod_magazine",
+            "_parent": "5fb64bc92b1b027b1f50bcf2",
+            "_props": {
+            "filters": [
+                {
+                "AnimationIndex": -1,
+                "Filter": [
+                    "5fb651b52b1b027b1f50bcff",
+                    "5fb651dc85f90547f674b6f4"
+                ]
+                }
+            ]
+            },
+            "_proto": "55d30c394bdc2dae468b4577",
+            "_required": false
+        },
+        {
+          "_id": "5fbcc1d9016cce60e8341ab5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "55d5a30f4bdc2d882f8b4574",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0faf68d174af02a96260b8",
+                  "56ea7165d2720b6e518b4583",
+                  "55d44fd14bdc2d962f8b456e",
+                  "5ea16d4d5aad6446a939753d",
+                  "5bb20dbcd4351e44f824c04e",
+                  "6033749e88382f4fab3fd2c5",
+                  "5b2240bf5acfc40dc528af69",
+                  "5d44334ba4b9362b346d1948",
+                  "5f633ff5c444ce7e3c30a006",
+                  "651bf5617b3b552ef6712cb7"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5fbcc3e4d6fa9c00c571bb5a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5dfe6104585a0c3e995c7b82",
+                  "544a3d0a4bdc2d1b388b4567",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "5b2389515acfc4771e1be0c0",
+                  "577d128124597739d65d0e56",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5c86592b2e2216000e69e77c",
+                  "5a37ca54c4a282000d72296a",
+                  "5d0a29fed7ad1a002769ad08",
+                  "58d2664f86f7747fec5834f6",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "5dff77c759400025ea5150cf",
+                  "626bb8532c923541184624b4",
+                  "62811f461d5df4475f46a332",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "6567e751a715f85433025998",
+                  "67641a851b2899700609901a",
+                  "6761759e7ee06333f108bf86"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "5fbcc3e4d6fa9c00c571bb5b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b2c6897e1b06cfd25cd9fd3"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5fbcc3e4d6fa9c00c571bb5c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b1b3abb4c9cf1a468f93ecb",
+                  "6b2be3291b8146b7bf0da24e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "5fbcc3e4d6fa9c00c571bb5d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5bb20e49d4351e3bac1212de",
+                  "5ba26b17d4351e00367f9bdd",
+                  "5dfa3d7ac41b2312ea33362a",
+                  "5c1780312e221602b66cc189",
+                  "5fb6564947ce63734e3fa1da",
+                  "5bc09a18d4351e003562b68e",
+                  "5c18b9192e2216398b5a8104",
+                  "5fc0fa957283c4046c58147e",
+                  "5894a81786f77427140b8347"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "CompactHandling": false,
+      "bFirerate": 900,
+      "Foldable": true,
+      "FoldedSlot": "mod_stock",
+    "ammoCaliber": "Caliber1143x23ACP",
+    "defAmmo": "5e81f423763d9f754677bf2e",
+    "defMagType": "5fb651b52b1b027b1f50bcff",
+      "Weight": 1.25,
+      "Ergonomics": 46,
+      "RecoilForceUp": 50,
+      "RecoilForceBack": 258,
+      "RecoilAngle": 90,
+      "RecoilCamera": 0.03,
+      "RecolDispersion": 10,
+      "SingleFireRate": 450,
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "HeatFactorGun": 1,
+      "HeatFactorByShot": 1.82,
+      "Width": 2,
+      "Height": 1,
+      "SizeReduceRight": 0,
+        "Chambers": [
+        {
+            "_id": "5fb64bc92b1b027b1f50bcfd",
+            "_mergeSlotWithChildren": false,
+            "_name": "patron_in_weapon",
+            "_parent": "5fb64bc92b1b027b1f50bcf2",
+            "_props": {
+            "filters": [
+                {
+                "Filter": [
+                    "5e81f423763d9f754677bf2e",
+                    "5efb0cabfb3e451d70735af5",
+                    "5efb0fc6aeb21837e749c801",
+                    "5efb0d4f4bc50b58e81710f3",
+                    "5ea2a8e200685063ec28c05a"
+                ]
+                }
+            ]
+            },
+            "_proto": "55d4af244bdc2d962f8b4571",
+            "_required": false
+        }
+        ]
+    },
+    "locales": {
+      "en": {
+        "name": "B&T SPC45 .45 ACP submachine gun",
+        "shortName": "SPC45",
+        "description": "Born from a European tender requesting a 9mm carbine with the same handling characteristics and ergonomics as the AR platform, the all-new SPC9 combines features from the B&T APC9, MP5, and AR platforms into one versatile firearm. Lightweight, reliable, well-balanced, accurate, safe, and modular—the SPC9 checks all the boxes. Thanks to B&T’s innovative and effective hydraulic buffer system, it is also one of the lightest recoiling 9mm carbines available. rechambered in .45 ACP."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 68000,
+    "handbookPriceRoubles": 19500,
+    "addtoTraders": false,
+    "masteries": true,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b2d40a62623f45d3c85945e",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "SPC45",
+        "_parent": "6b2d40a62623f45d3c85945f",
+        "_items": [
+          {
+            "_id": "6b2d40a62623f45d3c85945f",
+            "_tpl": "6b2c58e3e1b06cfd25cd9fd1",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              },
+              "Foldable": {
+                "Folded": false
+              }
+            }
+          },
+          {
+            "_id": "6b2c76ade6e2f8049815919f",
+            "_tpl": "6b1b3ad84c9cf1a468f93ecd",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a0",
+            "_tpl": "5fb651dc85f90547f674b6f4",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a1",
+            "_tpl": "55802f5d4bdc2dac148b458f",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a2",
+            "_tpl": "55d44fd14bdc2d962f8b456e",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a3",
+            "_tpl": "6b2c6897e1b06cfd25cd9fd3",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a4",
+            "_tpl": "6b1b3abb4c9cf1a468f93ecb",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a5",
+            "_tpl": "5bc09a18d4351e003562b68e",
+            "parentId": "6b2d40a62623f45d3c85945f",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "6b2c76ade6e2f804981591a6",
+            "_tpl": "5bc09a30d4351e00367fb7c8",
+            "parentId": "6b2c76ade6e2f804981591a4",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          }
+        ],
+        "_encyclopedia": "6b2c58e3e1b06cfd25cd9fd1"
+      }
+    ],
+    "traders": {
+      "PRAPOR": {
+        "6b2c58e3e1b06cfd25cd9fd2": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 54677,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "staticLootContainers": [],
+    "masterySections": [
+      {
+        "Level2": 600,
+        "Level3": 1300,
+        "Name": "SPC9",
+        "Templates": [
+          "6b1b2a614c9cf1a468f93ec7"
+        ]
+      }
+    ]
+  },
+  "6b2c6897e1b06cfd25cd9fd3": {
+    "itemTplToClone": "603372b4da11d6478d5a07ff",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/SPC9/spc45_barrel.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 0,
+      "Width": 1,
+      "Slots": [
+        {
+          "_id": "5c013b390db83400232ff0bc",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "6b1b3a5c4c9cf1a468f93ec9",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6b1d606e108ee4fce7493b3d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.16,
+      "Ergonomics": -2,
+      "Recoil": 0,
+      "CenterOfImpact": 0.25,
+      "Velocity": -16,
+      "Accuracy": 0,
+      "ExtraSizeForceAdd": false
+    },
+    "locales": {
+      "en": {
+        "name": "B&T SPC45 .45 ACP 4 inch barrel",
+        "shortName": "SPC45",
+        "description": "A 4-inch barrel for the B&T SPC45, chambered in .45 ACP."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "fleaPriceRoubles": 9800,
+    "handbookPriceRoubles": 4400,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 98
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 98
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 98
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 98
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 98
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 98
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "SKIER": {
+        "6b2c6897e1b06cfd25cd9fd4": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 6200,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
