@@ -15,7 +15,7 @@ public record ModMetadata : IModMetadata
     public string Author { get; init; } = "Eco - Eukyre";
     public List<string>? Contributors { get; init; } = null;
     public SemanticVersioning.Version Version { get; init; } = new(typeof(ModMetadata).Assembly.GetName().Version?.ToString(3));
-    public Range SptVersion { get; init; } = new("~4.1.6");
+    public Range SptVersion { get; init; } = new("~4.1.7");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, Range>? ModDependencies { get; init; } = new()
     {

@@ -39,3 +39,6 @@ EukEcoSPC9pack/obj/project.packagespec.json
 EukEcoSPC9pack/obj/rider.project.model.nuget.info
 EukEcoSPC9pack/obj/rider.project.restore.info
 EukEcoSPC9pack/bin/Debug/-1.0.0/EukEco-SPC9-pack.staticwebassets.endpoints.json
+EukEcoSPC9pack/bin/Debug/-1.0.0/Resources/db/CustomItems/SPC45.json
+EukEcoSPC9pack/bin/Debug/-1.0.0/Resources/db/CustomItems/SPC9_Glock_9x19.json
+EukEcoSPC9pack/obj/Debug/EukEcoSPC9pack.sourcelink.json

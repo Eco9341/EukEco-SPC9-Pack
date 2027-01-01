@@ -11,8 +11,8 @@
       "Slots": [
         {
           "_name": "mod_stock",
-          "_id": "59985e2686f77427a674c43e",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_id": "845187969dcce61b3b83cc80",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -28,29 +28,29 @@
           "_proto": "55d30c4c4bdc2db4468b457e"
         },
         {
-            "_id": "5fb64bc92b1b027b1f50bcf4",
-            "_mergeSlotWithChildren": false,
-            "_name": "mod_magazine",
-            "_parent": "5fb64bc92b1b027b1f50bcf2",
-            "_props": {
+          "_id": "28bbc0a403559994aae8f010",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
+          "_props": {
             "filters": [
-                {
+              {
                 "AnimationIndex": -1,
                 "Filter": [
-                    "5fb651b52b1b027b1f50bcff",
-                    "5fb651dc85f90547f674b6f4"
+                  "5fb651b52b1b027b1f50bcff",
+                  "5fb651dc85f90547f674b6f4"
                 ]
-                }
+              }
             ]
-            },
-            "_proto": "55d30c394bdc2dae468b4577",
-            "_required": false
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
         },
         {
-          "_id": "5fbcc1d9016cce60e8341ab5",
+          "_id": "634847f8597d169c9bb74172",
           "_mergeSlotWithChildren": false,
           "_name": "mod_pistol_grip",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -92,10 +92,10 @@
           "_required": true
         },
         {
-          "_id": "55d5a30f4bdc2d882f8b4574",
+          "_id": "fe67eb471ef134041e40f5cf",
           "_mergeSlotWithChildren": false,
           "_name": "mod_charge",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -119,10 +119,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5a",
+          "_id": "6d5c5739ba17152a4d81ec6f",
           "_mergeSlotWithChildren": false,
           "_name": "mod_scope",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -205,10 +205,10 @@
           "_required": false
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5b",
+          "_id": "b235781936e86b3de7d8f1db",
           "_mergeSlotWithChildren": false,
           "_name": "mod_barrel",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -223,10 +223,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5c",
+          "_id": "8d1a4340a72284a14fbf1cf8",
           "_mergeSlotWithChildren": false,
           "_name": "mod_handguard",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -242,10 +242,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5d",
+          "_id": "5cb2517d492b1874665e58f5",
           "_mergeSlotWithChildren": false,
           "_name": "mod_sight_rear",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
           "_props": {
             "filters": [
               {
@@ -272,47 +272,50 @@
       "bFirerate": 900,
       "Foldable": true,
       "FoldedSlot": "mod_stock",
-    "ammoCaliber": "Caliber1143x23ACP",
-    "defAmmo": "5e81f423763d9f754677bf2e",
-    "defMagType": "5fb651b52b1b027b1f50bcff",
-      "Weight": 1.25,
-      "Ergonomics": 46,
-      "RecoilForceUp": 50,
-      "RecoilForceBack": 258,
+      "ammoCaliber": "Caliber1143x23ACP",
+      "defAmmo": "5e81f423763d9f754677bf2e",
+      "defMagType": "5fb651b52b1b027b1f50bcff",
+      "Weight": 1.53,
+      "Ergonomics": 43,
+      "RecoilForceUp": 63,
+      "RecoilForceBack": 298,
       "RecoilAngle": 90,
-      "RecoilCamera": 0.03,
-      "RecolDispersion": 10,
+      "RecoilCamera": 0.036,
+      "RecolDispersion": 11,
       "SingleFireRate": 450,
       "CenterOfImpact": 0,
       "Velocity": 0,
       "HeatFactorGun": 1,
-      "HeatFactorByShot": 1.82,
+      "HeatFactorByShot": 2.07,
       "Width": 2,
       "Height": 1,
       "SizeReduceRight": 0,
-        "Chambers": [
+      "Chambers": [
         {
-            "_id": "5fb64bc92b1b027b1f50bcfd",
-            "_mergeSlotWithChildren": false,
-            "_name": "patron_in_weapon",
-            "_parent": "5fb64bc92b1b027b1f50bcf2",
-            "_props": {
+          "_id": "5dc2b2d2ccf20eb85d7a5713",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6b2c58e3e1b06cfd25cd9fd1",
+          "_props": {
             "filters": [
-                {
+              {
                 "Filter": [
-                    "5e81f423763d9f754677bf2e",
-                    "5efb0cabfb3e451d70735af5",
-                    "5efb0fc6aeb21837e749c801",
-                    "5efb0d4f4bc50b58e81710f3",
-                    "5ea2a8e200685063ec28c05a"
+                  "5e81f423763d9f754677bf2e",
+                  "5efb0cabfb3e451d70735af5",
+                  "5efb0fc6aeb21837e749c801",
+                  "5efb0d4f4bc50b58e81710f3",
+                  "5ea2a8e200685063ec28c05a"
                 ]
-                }
+              }
             ]
-            },
-            "_proto": "55d4af244bdc2d962f8b4571",
-            "_required": false
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
         }
-        ]
+      ],
+      "RecoilReturnSpeedHandRotation": 2.95,
+      "RecoilStableAngleIncreaseStep": 2.4,
+      "bEffDist": 150
     },
     "locales": {
       "en": {
@@ -453,7 +456,7 @@
         "Level3": 1300,
         "Name": "SPC9",
         "Templates": [
-          "6b1b2a614c9cf1a468f93ec7"
+          "6b2c58e3e1b06cfd25cd9fd1"
         ]
       }
     ]
@@ -472,10 +475,10 @@
       "Width": 1,
       "Slots": [
         {
-          "_id": "5c013b390db83400232ff0bc",
+          "_id": "342e3c5cdadbd6161e40a946",
           "_mergeSlotWithChildren": false,
           "_name": "mod_muzzle",
-          "_parent": "6b1b3a5c4c9cf1a468f93ec9",
+          "_parent": "6b2c6897e1b06cfd25cd9fd3",
           "_props": {
             "filters": [
               {
@@ -490,13 +493,17 @@
           "_required": false
         }
       ],
-      "Weight": 0.16,
-      "Ergonomics": -2,
+      "Weight": 0.18,
+      "Ergonomics": -3,
       "Recoil": 0,
-      "CenterOfImpact": 0.25,
-      "Velocity": -16,
+      "CenterOfImpact": 0.26,
+      "Velocity": -6,
       "Accuracy": 0,
-      "ExtraSizeForceAdd": false
+      "ExtraSizeForceAdd": false,
+      "HeatFactor": 1.01,
+      "CoolFactor": 1.02,
+      "DurabilityBurnModificator": 0.88,
+      "ConflictingItems": []
     },
     "locales": {
       "en": {
@@ -508,7 +515,7 @@
     "addtoInventorySlots": [],
     "addtoModSlots": false,
     "modSlot": [
-      "mod_muzzle"
+      "mod_barrel"
     ],
     "fleaPriceRoubles": 9800,
     "handbookPriceRoubles": 4400,

@@ -11,8 +11,8 @@
       "Slots": [
         {
           "_name": "mod_stock",
-          "_id": "59985e2686f77427a674c43e",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_id": "c47ae19816061728bd34cf91",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -28,34 +28,34 @@
           "_proto": "55d30c4c4bdc2db4468b457e"
         },
         {
-            "_id": "60339954d62c9b14ed777c09",
-            "_mergeSlotWithChildren": false,
-            "_name": "mod_magazine",
-            "_parent": "60339954d62c9b14ed777c06",
-            "_props": {
+          "_id": "376ef21cc8434948edc8fae3",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "6b2be3291b8146b7bf0da24c",
+          "_props": {
             "filters": [
-                {
+              {
                 "AnimationIndex": -1,
                 "Filter": [
-                    "5a7ad2e851dfba0016153692",
-                    "5a718b548dc32e000d46d262",
-                    "5a718da68dc32e000d46d264",
-                    "5a718f958dc32e00094b97e7",
-                    "630769c4962d0247b029dc60",
-                    "630767c37d50ff5e8a1ea71a",
-                    "63076701a987397c0816d21b"
+                  "5a7ad2e851dfba0016153692",
+                  "5a718b548dc32e000d46d262",
+                  "5a718da68dc32e000d46d264",
+                  "5a718f958dc32e00094b97e7",
+                  "630769c4962d0247b029dc60",
+                  "630767c37d50ff5e8a1ea71a",
+                  "63076701a987397c0816d21b"
                 ]
-                }
+              }
             ]
-            },
-            "_proto": "55d30c394bdc2dae468b4577",
-            "_required": false
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
         },
         {
-          "_id": "5fbcc1d9016cce60e8341ab5",
+          "_id": "bd4bd7e57b08854f8bed47dc",
           "_mergeSlotWithChildren": false,
           "_name": "mod_pistol_grip",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -97,10 +97,10 @@
           "_required": true
         },
         {
-          "_id": "55d5a30f4bdc2d882f8b4574",
+          "_id": "e8c54c182320946e7e27c306",
           "_mergeSlotWithChildren": false,
           "_name": "mod_charge",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -124,10 +124,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5a",
+          "_id": "e98f9da116550738e279097e",
           "_mergeSlotWithChildren": false,
           "_name": "mod_scope",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -210,10 +210,10 @@
           "_required": false
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5b",
+          "_id": "0152e6628bba81a54bcbfe93",
           "_mergeSlotWithChildren": false,
           "_name": "mod_barrel",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -228,10 +228,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5c",
+          "_id": "faac3525348ebf3ebeb235fc",
           "_mergeSlotWithChildren": false,
           "_name": "mod_handguard",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -247,10 +247,10 @@
           "_required": true
         },
         {
-          "_id": "5fbcc3e4d6fa9c00c571bb5d",
+          "_id": "182a23168221de736e407af4",
           "_mergeSlotWithChildren": false,
           "_name": "mod_sight_rear",
-          "_parent": "6b1b2a614c9cf1a468f93ec7",
+          "_parent": "6b2be3291b8146b7bf0da24c",
           "_props": {
             "filters": [
               {
@@ -280,10 +280,10 @@
       "defAmmo": "64b7bbb74b75259c590fa897",
       "defMagType": "5a718b548dc32e000d46d262",
       "ammoCaliber": "Caliber9x19PARA",
-      "Weight": 1.25,
+      "Weight": 1.4,
       "Ergonomics": 46,
-      "RecoilForceUp": 50,
-      "RecoilForceBack": 258,
+      "RecoilForceUp": 49,
+      "RecoilForceBack": 255,
       "RecoilAngle": 90,
       "RecoilCamera": 0.03,
       "RecolDispersion": 10,
@@ -294,7 +294,37 @@
       "HeatFactorByShot": 1.82,
       "Width": 2,
       "Height": 1,
-      "SizeReduceRight": 0
+      "SizeReduceRight": 0,
+      "RecoilReturnSpeedHandRotation": 3.2,
+      "RecoilStableAngleIncreaseStep": 2.2,
+      "bEffDist": 200,
+      "Chambers": [
+        {
+          "_id": "b4f5695ccbd3570f4b2e3b33",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "6b2be3291b8146b7bf0da24c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ]
     },
     "locales": {
       "en": {
@@ -435,7 +465,7 @@
         "Level3": 1300,
         "Name": "SPC9",
         "Templates": [
-          "6b1b2a614c9cf1a468f93ec7"
+          "6b2be3291b8146b7bf0da24c"
         ]
       }
     ]
@@ -453,10 +483,10 @@
       "ExtraSizeLeft": 0,
       "Slots": [
         {
-          "_id": "5ea16ada09aa976f2e7a51c0",
+          "_id": "e8a05370c6af09751913c5ed",
           "_mergeSlotWithChildren": false,
           "_name": "mod_mount_000",
-          "_parent": "6b1b3abb4c9cf1a468f93ecb",
+          "_parent": "6b2be3291b8146b7bf0da24e",
           "_props": {
             "filters": [
               {
@@ -474,10 +504,10 @@
           "_required": false
         },
         {
-          "_id": "5ea16ada09aa976f2e7a51c1",
+          "_id": "bc704e68fb76f73378cebe8e",
           "_mergeSlotWithChildren": false,
           "_name": "mod_mount_001",
-          "_parent": "6b1b3abb4c9cf1a468f93ecb",
+          "_parent": "6b2be3291b8146b7bf0da24e",
           "_props": {
             "filters": [
               {
@@ -495,10 +525,10 @@
           "_required": false
         },
         {
-          "_id": "5ea16ada09aa976f2e7a51c3",
+          "_id": "41bdf0af2c93be7871f85497",
           "_mergeSlotWithChildren": false,
           "_name": "mod_tactical_000",
-          "_parent": "6b1b3abb4c9cf1a468f93ecb",
+          "_parent": "6b2be3291b8146b7bf0da24e",
           "_props": {
             "filters": [
               {
@@ -520,10 +550,10 @@
           "_required": false
         },
         {
-          "_id": "5ea16ada09aa976f2e7a51c5",
+          "_id": "9910ba1b1ffdc0797b8e617b",
           "_mergeSlotWithChildren": false,
           "_name": "mod_foregrip",
-          "_parent": "6b1b3abb4c9cf1a468f93ecb",
+          "_parent": "6b2be3291b8146b7bf0da24e",
           "_props": {
             "filters": [
               {
@@ -573,10 +603,10 @@
           "_required": false
         },
         {
-          "_id": "5ea16ada09aa976f2e7a51c6",
+          "_id": "ad9f4b03ea5f6259536a2723",
           "_mergeSlotWithChildren": false,
           "_name": "mod_sight_front",
-          "_parent": "6b1b3abb4c9cf1a468f93ecb",
+          "_parent": "6b2be3291b8146b7bf0da24e",
           "_props": {
             "filters": [
               {
@@ -603,7 +633,8 @@
       "Ergonomics": 10,
       "Recoil": -0.5,
       "Width": 1,
-      "ExtraSizeForceAdd": false
+      "ExtraSizeForceAdd": false,
+      "ConflictingItems": []
     },
     "locales": {
       "en": {
@@ -615,7 +646,7 @@
     "addtoInventorySlots": [],
     "addtoModSlots": false,
     "modSlot": [
-      "mod_foregrip"
+      "mod_handguard"
     ],
     "fleaPriceRoubles": 13600,
     "handbookPriceRoubles": 6900,
