@@ -11,7 +11,7 @@ namespace EukEcoSPC9pack;
 public record ModMetadata : IModMetadata
 {
     public string ModGuid { get; init; } = "com.eukeco.spc9";
-    public string Name { get; init; } = "EukEco-SPC9-pack";
+    public string Name { get; init; } = "eukeco-SPC9-pack";
     public string Author { get; init; } = "Eco - Eukyre";
     public List<string>? Contributors { get; init; } = null;
     public SemanticVersioning.Version Version { get; init; } = new(typeof(ModMetadata).Assembly.GetName().Version?.ToString(3));
